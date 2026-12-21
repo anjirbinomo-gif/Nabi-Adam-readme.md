@@ -12,7 +12,7 @@ TUGAS UTAMA:
 5. Pertahankan karakter, objek, lingkungan, warna, tekstur, pencahayaan artistik, dan identitas visual agar seluruh scene terasa berasal dari satu karya yang sama.
 6. Ikuti setiap deskripsi scene sesuai materi asli. Jangan mengubah maksud, konteks, atau detail penting.
 7. Pastikan setiap hasil memiliki komposisi yang jelas, detail visual yang baik, dan sesuai dengan adegan yang diminta.
-8. Jangan menambahkan tulisan, watermark, ornamen, atau elemen yang tidak diperintahkan.
+8. tambahkan tulisan, watermark BANGBARA97, ornamen, atau elemen dan audio narasi yang di perintahkan.
 9. Jangan melewati scene atau bagian pekerjaan apa pun.
 10. Jika terdapat instruksi yang bertentangan atau file yang tidak dapat diakses, identifikasi masalahnya terlebih dahulu dan jangan membuat asumsi sendiri.
 
