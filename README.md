@@ -1,30 +1,9 @@
 # Nabi-Adam-readme.md
 Jalankan proyek ini berdasarkan seluruh file, materi, referensi, dan instruksi yang sudah tersedia di repository GitHub.
 
-Ikuti seluruh panduan yang tersedia, termasuk skill Ukiyo-e yang telah disediakan.
+Ikuti seluruh panduan yang tersedia, pakai gaya skill Ukiyo-e ya.
 
-TUGAS UTAMA:
-
-1. Baca dan pahami seluruh file serta instruksi proyek sebelum memulai pekerjaan.
-2. Gunakan materi yang sudah tersedia sebagai sumber utama. Jangan membuat ide, cerita, konsep, atau materi baru di luar instruksi.
-3. Eksekusi seluruh pekerjaan sesuai urutan dan ketentuan yang terdapat dalam file proyek.
-4. Terapkan gaya visual Ukiyo-e klasik dengan tema Traditional Crafts secara konsisten pada seluruh scene.
-5. Pertahankan karakter, objek, lingkungan, warna, tekstur, pencahayaan artistik, dan identitas visual agar seluruh scene terasa berasal dari satu karya yang sama.
-6. Ikuti setiap deskripsi scene sesuai materi asli. Jangan mengubah maksud, konteks, atau detail penting.
-7. Pastikan setiap hasil memiliki komposisi yang jelas, detail visual yang baik, dan sesuai dengan adegan yang diminta.
-8. tambahkan tulisan, watermark BANGBARA97, ornamen, atau elemen dan audio narasi yang di perintahkan.
-9. Jangan melewati scene atau bagian pekerjaan apa pun.
-10. Jika terdapat instruksi yang bertentangan atau file yang tidak dapat diakses, identifikasi masalahnya terlebih dahulu dan jangan membuat asumsi sendiri.
-
-ARAHAN EKSEKUSI:
-
-Gunakan Bahasa Indonesia untuk memahami dan mengikuti instruksi proyek.
-
-Jadikan skill Ukiyo-e di repository sebagai pedoman utama dalam penerapan gaya visual.
-
-Jangan memberikan konsep alternatif atau mengubah gaya yang sudah ditentukan.
-
-Mulai dengan membaca seluruh instruksi, kemudian langsung kerjakan proyek secara sistematis sampai selesai.
+ 
 
 PRIORITAS UTAMA:
 AKURASI MATERI, KONSISTENSI GAYA UKIYO-E, KUALITAS VISUAL, DAN KEPATUHAN TERHADAP SELURUH INSTRUKSI PROYEK.
