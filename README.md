@@ -1,94 +1,126 @@
 # Nabi-Adam-readme.md
 Jalankan proyek ini berdasarkan seluruh file, materi, referensi, dan instruksi yang sudah tersedia di repository GitHub.
 
-Ikuti seluruh panduan yang tersedia, pakai gaya skill Ukiyo-e ya.
+Ikuti seluruh panduan yang tersedia, pakai gaya ala sejarah Islam.terus instruksi narasi ada di tiap folder yang mengandung story board biar konek antara ucapan audio dan visual video. pakai watermark BANGBARA97.teurs di pertengahan 
 
- 
 
 PRIORITAS UTAMA:
-AKURASI MATERI, KONSISTENSI GAYA UKIYO-E, KUALITAS VISUAL, DAN KEPATUHAN TERHADAP SELURUH INSTRUKSI PROYEK.
+MERASA DOAMU BELUM DIJAWAB? JANGAN BERHENTI BERDOA
 
-NARASI : SEBELUM MANUSIA MENGENAL PERADABAN — PART 1
+[00:00–00:35 | HOOK]
 
-Bayangkan sebuah masa ketika belum ada manusia yang membangun rumah, belum ada kota, belum ada kendaraan, bahkan belum ada peradaban seperti yang kita kenal sekarang.
+Pernahkah kamu berdoa berkali-kali untuk sesuatu, tetapi sampai hari ini belum juga mendapat jawaban?
 
-Bumi telah melalui perjalanan yang sangat panjang. Pegunungan menjulang tinggi, lautan terbentang luas, hutan tumbuh di berbagai penjuru, dan berbagai bentuk kehidupan menghuni planet ini.
+Kamu sudah meminta dalam sujud. Kamu sudah berdoa setelah salat. Bahkan, terkadang kamu berdoa dalam diam, ketika tidak ada seorang pun yang tahu apa yang sedang kamu harapkan.
 
-Namun, pernahkah kita bertanya...
+Namun, hari demi hari berlalu, dan keadaan seolah masih sama.
 
-Apa yang sebenarnya ada di bumi sebelum manusia pertama diciptakan?
+Lalu muncul sebuah pertanyaan dalam hati...
 
-Untuk memahami pertanyaan ini, kita harus kembali pada sebuah kisah yang jauh lebih tua daripada sejarah peradaban manusia.
+Apakah Allah mendengar doaku?
 
-Dalam ajaran Islam, manusia pertama bukanlah hasil dari sebuah peradaban yang berkembang selama ribuan tahun. Manusia pertama adalah Nabi Adam AS, yang diciptakan oleh Allah SWT.
+[00:35–01:20 | CERITA KEHIDUPAN]
 
-Tetapi ada satu bagian dalam Al-Qur'an yang membuat kisah penciptaan manusia menjadi semakin menarik.
+Ada kalanya seseorang terlihat baik-baik saja di hadapan orang lain, tetapi menyimpan begitu banyak harapan di dalam hatinya.
 
-Dalam Surah Al-Baqarah ayat 30, Allah menyampaikan kepada para malaikat bahwa Dia akan menjadikan seorang khalifah di bumi.
+Ia mungkin sedang menunggu pekerjaan yang lebih baik. Berharap keluarganya diberikan kesehatan. Menginginkan kehidupan yang lebih tenang. Atau sedang berjuang melewati masalah yang tidak mudah diceritakan kepada siapa pun.
 
-Mendengar hal tersebut, para malaikat bertanya, mengapa Allah akan menjadikan makhluk yang berpotensi membuat kerusakan dan menumpahkan darah di bumi?
+Setiap hari ia berusaha. Setiap malam ia berdoa.
 
-Pertanyaan ini mengundang perenungan yang sangat dalam.
+Tetapi ketika hasil yang diharapkan belum datang, rasa lelah mulai muncul.
 
-Mengapa para malaikat menyebut tentang kerusakan dan pertumpahan darah sebelum manusia diciptakan?
+Jika kamu pernah merasakan hal seperti ini, jangan terburu-buru menganggap bahwa doamu tidak berarti.
 
-Apakah sebelumnya pernah ada makhluk yang hidup di bumi dan melakukan kerusakan?
+Sebab, Allah mengetahui apa yang ada di dalam hatimu, bahkan sesuatu yang belum mampu kamu ungkapkan melalui kata-kata.
 
-Sebagian ulama tafsir menjelaskan bahwa pertanyaan malaikat tersebut mungkin berkaitan dengan pengetahuan mereka tentang makhluk sebelumnya. Ada pula penjelasan lain mengenai pemahaman para malaikat terhadap sifat makhluk yang akan diciptakan.
+[01:20–02:35 | KISAH NABI ZAKARIA]
 
-Namun, Al-Qur'an tidak secara tegas menyebut bahwa makhluk tersebut adalah manusia purba.
+Cobalah kita renungkan kisah Nabi Zakaria alaihissalam.
 
-Karena itu, kita tidak boleh memastikan sesuatu yang memang tidak dijelaskan oleh wahyu.
+Dalam Al-Qur'an, Allah menceritakan bagaimana Nabi Zakaria memohon kepada-Nya agar diberikan seorang keturunan.
 
-Di sisi lain, ilmu pengetahuan modern menemukan berbagai bukti bahwa bumi telah dihuni oleh beragam makhluk hidup jauh sebelum kemunculan manusia modern.
+Beliau telah mencapai usia lanjut. Istrinya pun disebutkan dalam doanya sebagai seorang yang tidak dapat melahirkan.
 
-Fosil-fosil yang ditemukan di berbagai belahan dunia memperlihatkan perjalanan kehidupan yang sangat panjang.
+Secara manusiawi, harapan itu tampak sangat sulit untuk terwujud.
 
-Ada makhluk berukuran raksasa yang pernah menguasai daratan, berbagai jenis hewan purba yang hidup di lautan, serta nenek moyang sejumlah spesies yang masih kita kenal hingga hari ini.
+Namun, Nabi Zakaria tidak berhenti berdoa.
 
-Tetapi semua itu bukanlah bukti bahwa mereka adalah makhluk yang dimaksud dalam percakapan para malaikat.
+Beliau mengadu kepada Allah dengan penuh kerendahan hati.
 
-Sains mempelajari sejarah alam melalui bukti fisik, sedangkan Al-Qur'an memberikan petunjuk tentang penciptaan dan tujuan kehidupan.
+Dalam Surah Al-Anbiya ayat 89, Allah mengabadikan doa beliau:
 
-Keduanya perlu dipahami sesuai dengan ruang lingkup masing-masing.
+رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنْتَ خَيْرُ الْوَارِثِينَ
 
-Kemudian, tibalah kita pada bagian paling penting dari kisah ini.
+Rabbi laa tadzarnii fardan wa anta khairul waaritsiin.
 
-Allah menciptakan Adam dari tanah.
+Artinya:
 
-Dalam berbagai ayat Al-Qur'an, penciptaan manusia dijelaskan melalui tahapan dan istilah yang berkaitan dengan tanah dan unsur pembentuknya.
+"Ya Tuhanku, janganlah Engkau membiarkan aku hidup seorang diri, dan Engkaulah Waris yang paling baik."
 
-Nabi Adam AS bukan sekadar makhluk yang hidup di bumi.
+Kemudian, Allah mengabulkan permohonannya dan menganugerahkan Yahya kepadanya.
 
-Beliau adalah manusia pertama yang menjadi awal keturunan manusia menurut ajaran Islam.
+Kisah ini mengajarkan kepada kita bahwa sesuatu yang terlihat sulit menurut manusia tidak berada di luar kekuasaan Allah.
 
-Allah mengajarkan kepada Adam nama-nama benda, sebagaimana dijelaskan dalam Surah Al-Baqarah ayat 31.
+Tetapi, kita juga harus memahami bahwa kisah Nabi Zakaria bukan berarti setiap doa akan terwujud dengan cara dan waktu yang sama seperti yang kita inginkan.
 
-Ini menjadi salah satu gambaran tentang keistimewaan manusia: kemampuan untuk belajar, memahami, mengenali, dan memperoleh ilmu pengetahuan.
+Kisah ini mengajarkan tentang keteguhan dalam berdoa, kerendahan hati, dan keyakinan kepada kekuasaan Allah.
 
-Dan dari sinilah perjalanan panjang manusia dimulai.
+[02:35–03:35 | RENUNGAN ISLAMI]
 
-Dari seorang manusia pertama, lahirlah keturunan yang kemudian menyebar ke berbagai penjuru bumi.
+Allah berfirman dalam Surah Al-Baqarah ayat 186:
 
-Mereka membangun kehidupan, mengenal lingkungan, belajar bertahan hidup, dan pada akhirnya membentuk berbagai peradaban.
+"Dan apabila hamba-hamba-Ku bertanya kepadamu tentang Aku, maka sesungguhnya Aku dekat. Aku mengabulkan permohonan orang yang berdoa apabila dia berdoa kepada-Ku."
 
-Tetapi ada satu pelajaran besar yang sering kita lupakan.
+Ayat ini mengingatkan kita bahwa Allah Maha Mendengar setiap doa hamba-Nya.
 
-Manusia mungkin bisa membangun kota yang megah, menciptakan teknologi yang luar biasa, dan menguasai berbagai penjuru dunia.
+Mungkin hari ini kamu belum mendapatkan pekerjaan yang diharapkan.
 
-Namun, semua itu tidak menjadikan manusia lebih tinggi daripada Sang Pencipta.
+Mungkin kesulitan yang sedang kamu hadapi belum menemukan jalan keluar.
 
-Sebab sebelum manusia mengenal dunia, Allah telah menciptakan bumi beserta seluruh isinya.
+Atau mungkin ada seseorang yang sangat kamu harapkan kehadirannya, tetapi keadaan belum berubah.
 
-Dan sebelum manusia memahami rahasia kehidupan, Allah telah mengetahui segala sesuatu.
+Tetaplah berdoa.
 
-Lalu, bagaimana kehidupan manusia pertama dimulai setelah penciptaan Nabi Adam AS?
+Namun, jangan hanya menunggu. Teruslah berusaha, perbaiki diri, dan lakukan apa yang masih bisa kamu lakukan.
 
-Bagaimana beliau menjalani kehidupan, mengenal dunia, dan memulai perjalanan panjang umat manusia?
+Jangan biarkan penantian membuatmu kehilangan harapan.
 
-Kisah itu akan membawa kita pada bab berikutnya.
+Sebab, hidup bukan hanya tentang mendapatkan apa yang kita inginkan, tetapi juga tentang belajar percaya kepada Allah dalam setiap keadaan.
 
-Karena sejarah manusia bukan hanya tentang bagaimana kita berasal...
+[03:35–04:35 | AJAKAN BERDOA]
 
-Tetapi juga tentang untuk apa kita diciptakan.
+Sekarang, mari kita berdoa sejenak.
 
+Ya Allah...
+
+Jika ada harapan yang selama ini kami simpan dalam hati, Engkau Maha Mengetahuinya.
+
+Jika ada kesulitan yang belum mampu kami selesaikan, berikanlah kami kekuatan untuk menghadapinya.
+
+Jika ada doa yang belum terwujud, jangan biarkan kami kehilangan kesabaran dan harapan kepada-Mu.
+
+Bimbinglah langkah kami menuju jalan yang baik.
+
+Lapangkanlah hati kami ketika menghadapi kesulitan.
+
+Berikanlah yang terbaik bagi kehidupan kami, keluarga kami, dan masa depan kami.
+
+Ampunilah dosa-dosa kami, kuatkan iman kami, dan jangan biarkan hati kami jauh dari mengingat-Mu.
+
+Aamiin ya Rabbal 'alamin.
+
+[04:35–05:00 | PENUTUP]
+
+Untuk kamu yang hari ini masih menunggu jawaban dari sebuah doa...
+
+Jangan berhenti meminta kepada Allah.
+
+Teruslah berusaha, teruslah memperbaiki diri, dan jangan pernah berputus asa dari rahmat-Nya.
+
+Kita mungkin belum mengetahui apa yang akan terjadi esok hari.
+
+Namun, kita selalu bisa kembali kepada Allah melalui doa.
+
+Semoga Allah memberikan yang terbaik untuk kita semua.
+
+Aamiin.
